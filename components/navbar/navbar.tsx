@@ -19,7 +19,7 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { name: "German Shepherd", href: "/Germanshepherd" },
+    { name: "German Shepherd", href: "/breed/Germanshepherd" },
     { name: "Rottweiler", href: "/Rottweiler" },
     { name: "Labrador", href: "/Labrador" },
     { name: "Husky", href: "/Husky" },
@@ -42,13 +42,12 @@ export function Navbar() {
             <NavigationMenuList>
               {navLinks.map((link) => (
                 <NavigationMenuItem key={link.name}>
-                  <Link href={link.href} legacyBehavior passHref>
-                    <NavigationMenuLink
-                      className={navigationMenuTriggerStyle()}
-                    >
-                      {link.name}
-                    </NavigationMenuLink>
-                  </Link>
+                  <NavigationMenuLink
+                    className={navigationMenuTriggerStyle()}
+                    asChild
+                  >
+                    <Link href={link.href}>{link.name}</Link>
+                  </NavigationMenuLink>
                 </NavigationMenuItem>
               ))}
             </NavigationMenuList>
