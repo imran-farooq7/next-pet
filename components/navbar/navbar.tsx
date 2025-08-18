@@ -20,9 +20,9 @@ export function Navbar() {
 
   const navLinks = [
     { name: "German Shepherd", href: "/breed/Germanshepherd" },
-    { name: "Rottweiler", href: "/Rottweiler" },
-    { name: "Labrador", href: "/Labrador" },
-    { name: "Husky", href: "/Husky" },
+    { name: "Rottweiler", href: "/breed/Rottweiler" },
+    { name: "Labrador", href: "/breed/Labrador" },
+    { name: "Husky", href: "/breed/Husky" },
   ];
 
   return (

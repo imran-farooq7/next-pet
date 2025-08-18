@@ -1,4 +1,5 @@
 import { getBreedImages } from "@/actions/breeds";
+import { DogCarousel } from "@/components/image-carousel/dog-carousel";
 
 const BreedDetailsPage = async ({
   params,
@@ -7,7 +8,11 @@ const BreedDetailsPage = async ({
 }) => {
   const { breed } = await params;
   const { images } = await getBreedImages(breed);
-  return <div>{JSON.stringify(images, null, 3)}</div>;
+  return (
+    <div className="flex min-h-screen flex-col items-center justify-center">
+      <DogCarousel images={images} />
+    </div>
+  );
 };
 
 export default BreedDetailsPage;
